@@ -1,0 +1,8 @@
+GitHub Publishing Instructions for AI Mock Data Generator:
+
+1. Go to https://github.com/new and create a new repository named 'day_030_ai_mock_data_generator'.
+2. Do NOT initialize it with a README, .gitignore, or License (since they already exist).
+3. Run the following commands in this directory:
+   git remote add origin <your-github-repo-url>
+   git branch -M main
+   git push -u origin main
